@@ -10,7 +10,6 @@ Engineering student who likes building robots, figuring out why they fail, and f
 
 - Bachelor of Engineering (Honours), **Monash University**, intending to specialise in Mechanical Engineering
 - Arm subteam at **Monash Nova Rover**, developing a cable-driven wrist for the rover's arm
-- 2025 School Dux, Viewbank College (98.95 ATAR)
 - Selected for **VCE Top Designs 2026** (Melbourne Museum): AutoBerryPicker was one of ten Systems Engineering projects chosen statewide
 - Interested in robotics, mechatronics and aerospace. Currently learning more about computer vision, embedded systems and control
 - Tutor VCE Maths Methods & Physics outside of engineering
